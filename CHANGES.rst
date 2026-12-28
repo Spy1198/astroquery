@@ -17,6 +17,9 @@ esa.xmm_newton
 
 - Change in the URL to retrieve the response matrices. [#3742]
 
+- Fixed invalid instruments and bands being skipped when several are passed, and
+  the lists passed by the user being changed. [#3749]
+
 mast
 ^^^^
 
